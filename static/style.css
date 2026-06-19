@@ -1,0 +1,65 @@
+:root {
+    --bg: #f5f6fa;
+    --card-bg: #ffffff;
+    --text: #333333;
+    --navbar: #2c3e50;
+    --sidebar: #2c3e50;
+    --border: #dee2e6;
+    --table-stripe: #f2f2f2;
+    --text-muted: #666666;
+}
+
+.dark-mode {
+    --bg: #1a1d23;
+    --card-bg: #21252b;
+    --text: #e0e0e0;
+    --navbar: #1a1d23;
+    --sidebar: #1a1d23;
+    --border: #333842;
+    --table-stripe: #282c34;
+    --text-muted: #999999;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    transition: all 0.3s ease;
+}
+
+.card {
+    background: var(--card-bg);
+    border-color: var(--border);
+}
+
+.navbar {
+    background: var(--navbar) !important;
+}
+
+.table {
+    color: var(--text);
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+    background-color: var(--table-stripe);
+    color: var(--text);
+}
+
+.text-muted {
+    color: var(--text-muted) !important;
+}
+
+.sidebar {
+    background: var(--sidebar);
+}
+
+.dark-toggle {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.3);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: all 0.3s;
+}
+.dark-toggle:hover { background: rgba(255,255,255,0.1); }
